@@ -10,4 +10,4 @@ def generatePassphrase(length):
         passphrase += secrets.SystemRandom().choice(words)
         if i != length-1:
             passphrase += "-"
-    print(passphrase)
+    return passphrase
