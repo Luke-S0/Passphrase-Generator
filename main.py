@@ -2,7 +2,8 @@ import phrasegen
 
 
 def main():
-    input(phrasegen.generatePassphrase(4))
+    length = int(input("Enter passphrase length: "))
+    input(phrasegen.generatePassphrase(length))
 
 try:
     main()
