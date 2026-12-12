@@ -1,5 +1,4 @@
 import secrets
-import string
 
 def generatePassphrase(length, delimiter):
     with open("words.txt", "r") as f:
