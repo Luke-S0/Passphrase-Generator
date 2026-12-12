@@ -1,7 +1,7 @@
 import secrets
 
-def generatePassphrase(length, delimiter):
-    with open("words.txt", "r") as f:
+def generatePassphrase(fileName, length, delimiter):
+    with open(fileName, "r") as f:
         words = f.read().splitlines()
 
     passphrase = ""

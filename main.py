@@ -9,7 +9,7 @@ def main():
     delimiter = input("Enter delimiter (or press ENTER for default): ")
     if delimiter == "":
         delimiter = "-"
-    input(phrasegen.generatePassphrase(length, delimiter))
+    input(phrasegen.generatePassphrase(globals.wordsFile, length, delimiter))
 
 try:
     main()
