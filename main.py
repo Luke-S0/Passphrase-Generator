@@ -1,10 +1,11 @@
 import phrasegen
-
+import globals
+import utils
 
 def main():
-    print("PASSPHRASE GENERATOR V1.0.0")
+    print(f"PASSPHRASE GENERATOR v{globals.version}")
     print("-"*60)
-    length = int(input("Enter passphrase length: "))
+    length = utils.intInput("Enter passphrase length: ")
     delimiter = input("Enter delimiter (or press ENTER for default): ")
     if delimiter == "":
         delimiter = "-"
