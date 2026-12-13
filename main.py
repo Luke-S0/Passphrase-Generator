@@ -30,10 +30,17 @@ def main():
 
     print(f"PASSPHRASE GENERATOR v{globals.version}\nPress ENTER to generate a new passphrase")
     print("-"*60)
-    passphrase = phrasegen.generatePassphrase(fileName, length, delimiter)
+    while True:
+        passphrase = phrasegen.generatePassphrase(fileName, length, delimiter)
 
-    print(passphrase)
-    input("> copy, settings, exit\n")
+        print(passphrase)
+        command = input("> copy, settings, exit\n")
+        if command == "exit":
+            raise SystemExit
+        elif command == "settings":
+            fileName, length, delimiter = settings()
+        elif command == "copy":
+            print("Not implemented")
     
 try:
     main()
