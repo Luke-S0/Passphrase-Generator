@@ -8,10 +8,11 @@ def main():
     print(f"PASSPHRASE GENERATOR v{globals.version}")
     print("-"*60)
 
-    useDefaultFile = input("Use default words list?")
-    if useDefaultFile == "no":
-        fileName = filedialog.askopenfilename()
-    else:
+    fileName = filedialog.askopenfilename(
+        title="Choose a words list file", 
+        filetypes=globals.supportedWordsListFileTypes
+    )
+    if fileName == "":
         fileName = globals.wordsFile
     length = utils.intInput("Enter passphrase length: ")
     delimiter = input("Enter delimiter (or press ENTER for default): ")
