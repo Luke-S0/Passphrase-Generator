@@ -18,11 +18,22 @@ def settings():
 
     return fileName, length, delimiter
 
+def loadDefaults():
+    fileName = globals.wordsFile
+    length = 4
+    delimiter = "-"
+
+    return fileName, length, delimiter
+
 def main():
-    print(f"PASSPHRASE GENERATOR v{globals.version}")
+    fileName, length, delimiter = loadDefaults()
+
+    print(f"PASSPHRASE GENERATOR v{globals.version}\nPress ENTER to generate a new passphrase")
     print("-"*60)
-    fileName, length, delimiter = settings()
-    input(phrasegen.generatePassphrase(fileName, length, delimiter))
+    passphrase = phrasegen.generatePassphrase(fileName, length, delimiter)
+
+    print(passphrase)
+    input("> copy, settings, exit\n")
     
 try:
     main()
