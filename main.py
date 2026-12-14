@@ -20,8 +20,8 @@ def settings():
 
 def loadDefaults():
     fileName = globals.wordsFile
-    length = 4
-    delimiter = "-"
+    length = globals.length
+    delimiter = globals.delimiter
 
     return fileName, length, delimiter
 
